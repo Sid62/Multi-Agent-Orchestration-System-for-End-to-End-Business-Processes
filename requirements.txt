@@ -1,0 +1,33 @@
+# Project 37 - Multi-Agent Orchestration System
+# Backend dependencies - run from project root: pip install -r requirements.txt
+
+# Web frameworks
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+streamlit>=1.29.0
+
+# LLM & orchestration (local, free)
+langgraph>=0.0.26
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-ollama>=0.0.6
+
+# Vector store & embeddings (local)
+chromadb>=0.4.22
+sentence-transformers>=2.2.2
+
+# Data & validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# HTTP client for frontend -> backend
+httpx>=0.26.0
+requests>=2.31.0
+
+# SQLite (stdlib, no extra package; optional for explicit driver)
+# Python 3.x includes sqlite3
+
+# Utilities
+python-dotenv>=1.0.0
+structlog>=24.1.0
+tenacity>=8.2.0
